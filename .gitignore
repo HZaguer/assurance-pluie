@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+.venv/
+
+# Fichiers generes par SmartPy quand on lance les tests
+Oracle/
+Deploiement/
+Refus/
+UC[0-9]/
+
+# Secrets : ne jamais publier une cle privee
+.env
+*.key
+
+# Systeme et editeur
+.DS_Store
+.vscode/
